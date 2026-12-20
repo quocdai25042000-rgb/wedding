@@ -41,8 +41,8 @@ wedding/
 
 ## 📅 Thông tin sự kiện
 
-- **Ngày:** Thứ Ba, 29.04.2025 (Tức Ngày 2 Tháng 4 Năm Ất Tỵ)
-- **Giờ:** 11h00
+- **Ngày:** Thứ Hai, 11.01.2026 (Tức Ngày 4 Tháng 1 Năm Ất Tỵ)
+- **Giờ:** 11h30
 - **Địa điểm:** GIA ĐÌNH NHÀ TRAI - Thôn 12 - Xã Quỳnh Vinh - Thị xã Hoàng Mai - Tỉnh Nghệ An
 
 ## 👤 Tác giả
